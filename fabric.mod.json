@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "Goobis13246"
+    ],
+    "environment": "*",
+    "id": "goobis13246",
+    "version": "1.0.0",
+    "name": "My Hero Mania",
+    "description": "Addon for palladium that adds the quirks from My Hero Acadamie",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}

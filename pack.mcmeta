@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "goobis13246",
+        "pack_format": 15,
+        "description": "Addon for palladium that adds the quirks from My Hero Acadamie",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}
